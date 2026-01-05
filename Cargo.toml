@@ -1,0 +1,11 @@
+[package]
+name = "rust-snake"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ggez = "0.9.3"
+glam = { version = "0.24", features = ["mint"] }
+hecs = "0.10.5"
+itertools = "0.13.0"
+rand = "0.8"
